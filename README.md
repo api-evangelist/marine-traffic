@@ -97,7 +97,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Marine Traffic Agentic Access](https://apis.io/agentic-access/marine-traffic/marine-traffic-agentic-access/)
+- [MarineTraffic Agentic Access](https://apis.io/agentic-access/marine-traffic/marine-traffic-agentic-access/)
 
 #### JSON Schema (5)
 
@@ -125,9 +125,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Marine Traffic Port Call Example](https://apis.io/examples/marine-traffic/marine-traffic-port-call-example/)
-- [Marine Traffic Vessel Position Example](https://apis.io/examples/marine-traffic/marine-traffic-vessel-position-example/)
-- [Marine Traffic Voyage Forecast Example](https://apis.io/examples/marine-traffic/marine-traffic-voyage-forecast-example/)
+- [MarineTraffic Port Call Example](https://apis.io/examples/marine-traffic/marine-traffic-port-call-example/)
+- [MarineTraffic Vessel Position Example](https://apis.io/examples/marine-traffic/marine-traffic-vessel-position-example/)
+- [MarineTraffic Voyage Forecast Example](https://apis.io/examples/marine-traffic/marine-traffic-voyage-forecast-example/)
 
 #### Collections (23)
 
@@ -168,26 +168,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Marine Traffic Authentication](https://apis.io/security/marine-traffic/marine-traffic-authentication/)
-- [Marine Traffic Domain Security](https://apis.io/security/marine-traffic/marine-traffic-domain-security/)
+- [MarineTraffic Authentication](https://apis.io/security/marine-traffic/marine-traffic-authentication/)
+- [MarineTraffic Domain Security](https://apis.io/security/marine-traffic/marine-traffic-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Marine Traffic Plans Pricing](https://apis.io/plans/marine-traffic/marine-traffic-plans-pricing/)
+- [MarineTraffic Plans Pricing](https://apis.io/plans/marine-traffic/marine-traffic-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Marine Traffic Rate Limits](https://apis.io/rate-limits/marine-traffic/marine-traffic-rate-limits/)
+- [MarineTraffic Rate Limits](https://apis.io/rate-limits/marine-traffic/marine-traffic-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Marine Traffic Finops](https://apis.io/finops/marine-traffic/marine-traffic-finops/)
+- [MarineTraffic Finops](https://apis.io/finops/marine-traffic/marine-traffic-finops/)
 
 ## Where to find this API
 
@@ -195,25 +195,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.marinetraffic.com/)
 - [Documentation](https://servicedocs.marinetraffic.com/)
+- [Getting started](https://support.marinetraffic.com/en/articles/15971431-11-september-2026-getting-started-with-the-terminal-activity-tab)
 - [API reference](https://servicedocs.marinetraffic.com/)
+- [Pricing](https://www.marinetraffic.com/en/online-services/plans)
 - [Support](https://support.marinetraffic.com/en/articles/9552659-api-services)
 - [Terms of service](https://www.kpler.com/company/terms-of-use)
 - [GitHub](https://github.com/marinetraffic)
 
 ## API Evangelist rating
 
-**Kin Score 40.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 42.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 61.7 |
+| Contract quality | 67.4 |
 | Contract governance | 27.3 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 23.7 |
+| Access clarity | 29.8 |
 
-**Agent readiness 30.8** — agent-ready
+**Agent readiness 30.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -238,8 +240,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/marine-traffic/](https://apis.io/providers/marine-traffic/).
 
